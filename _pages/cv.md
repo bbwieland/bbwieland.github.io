@@ -21,7 +21,7 @@ redirect_from:
 
 ## Work Experience
 
-### Philadelphia Phillies, Lead Quantitative Analyst
+### Philadelphia Phillies, Senior Quantitative Analyst
 
 * June 2024 - Present
 * Developed and maintained pitching projections model.
